@@ -2,8 +2,8 @@
 Archive of python application studies and examples
 
 ```
-python -m venv ./env
-.\env\Scripts\Activate.ps1
+python -m venv venv
+source venv/bin/activate
 python -m pip install pip -U
 python -m pip install -r requirements.txt
 ```

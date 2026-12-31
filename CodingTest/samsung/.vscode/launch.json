@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python Debugger: Current File",
+      "type": "python",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "args": [
+        "<",
+        "${relativeFileDirname}/${fileBasenameNoExtension}.txt"
+      ]
+    },
+    {
+      "name": "C++ Run without Debugging",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${fileDirname}/tmp_${fileBasenameNoExtension}",
+      "stdio": "${relativeFileDirname}/${fileBasenameNoExtension}.txt",
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "externalConsole": true,
+      "preLaunchTask": "build",
+      "console": "integratedTerminal"
+    }
+  ]
+}
